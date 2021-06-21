@@ -1067,8 +1067,6 @@ getName(name)       <span class="comment">// ✓ ok</span>
 </li>
 <li>
 <p>Never start a line with <code>(</code>, <code>[</code>, <code>`</code>, or a handful of other unlikely possibilities.</p>
-<p>This is the only gotcha with omitting semicolons, and <code>standard</code> protects you from this potential issue.</p>
-<p>(The full list is: <code>[</code>, <code>(</code>, <code>`</code>, <code>+</code>, <code>*</code>, <code>/</code>, <code>-</code>, <code>,</code>, <code>.</code>, but most of these will never appear at the start of a line in real code.)</p>
 <p>eslint: <a href="http://eslint.org/docs/rules/no-unexpected-multiline"><code>no-unexpected-multiline</code></a></p>
 <pre><code class="hljs language-js"><span class="comment">// ✓ ok</span>
 ;(<span class="function"><span class="keyword">function</span> (<span class="params"></span>) </span>{
@@ -1091,16 +1089,6 @@ getName(name)       <span class="comment">// ✓ ok</span>
 
 <span class="comment">// ✗ avoid</span>
 <span class="string">`hello`</span>.indexOf(<span class="string">'o'</span>)
-</code></pre>
-<p>Note: If you're often writing code like this, you may be trying to be too clever.</p>
-<p>Clever short-hands are discouraged, in favor of clear and readable expressions, whenever
-possible.</p>
-<p>Instead of this:</p>
-<pre><code class="hljs language-js">;[<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>].forEach(bar)
-</code></pre>
-<p>This is strongly preferred:</p>
-<pre><code class="hljs language-js"><span class="keyword">var</span> nums = [<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>]
-nums.forEach(bar)
 </code></pre>
 </li>
 </ul>
