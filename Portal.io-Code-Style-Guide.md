@@ -1,3 +1,5 @@
+Adapted from the StandardJS Code Style Guide.
+
 <h2 id="rules"><a href="#rules">Rules</a></h2>
 <ul>
 <li>
