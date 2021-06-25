@@ -3,7 +3,7 @@ This set of rules are developed to standardise our use of Git branching for Port
 
 ## Rules
 1. Anything on the `main` branch is deployable.
-2. To work on something new, branch off from `main` and give a descriptive name.
+2. To work on something new, branch off from `main` and give a descriptive name. Do not work on several things on any one branch, keep the features to be implemented true to the branch name given. If you are working on several features simultaneously, work on separate branches.
 3. Commit to the branch locally and regularly. Push to the same named branch on GitHub.
 4. Open a pull request once you think the branch is ready for merging.
 5. The other person will review the code and verify that it is ready for merging.
